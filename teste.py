@@ -1,2 +1,2 @@
 import streamlit as st
-st.writer("Alô mundo")
+st.write("Alô mundo")
